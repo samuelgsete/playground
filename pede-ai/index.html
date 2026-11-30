@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+        <link rel="stylesheet" href="assets/css/base.css">
+        <title>Pede Ai - Olá de novo</title>
+    </head>
+    <body>
+        <div id="conteudo">
+            <main>
+                <img src="assets/img/logo.png" alt="Pede Ai">
+
+                <section class="formulario my-5">
+
+                    <form method="POST">
+
+                        <h1 class="titulo my-2">Olá de novo</h1>
+                        <p class="subtitulo my-2">
+                            Entre e peça seu lanche favorito &#x1F60B;
+                        </p>
+
+                        <div class="campo my-3 mt-4">
+                            <label for="email">Digite seu e-mail</label>
+                            <span class="material-symbols-outlined icone">
+                                mail
+                            </span>
+                            <input 
+                                id="email"
+                                name="email"
+                                type="email"
+                                placeholder="seuemail@exemplo.com"
+                                required
+                                autofocus
+                            >
+                        </div>
+                        <div class="campo my-3">
+                            <label for="senha">Digite sua senha</label>
+                            <span class="material-symbols-outlined icone">
+                                lock
+                            </span>
+                            <input 
+                                id="senha"
+                                name="senha"
+                                type="password"
+                                required
+                                placeholder="•••••"
+                            >
+                        </div>
+
+                        <div class="caixa-selecao my-3">
+                            <input 
+                                id="conectado"
+                                type="checkbox"
+                                name="conectado"
+                                value="Matenha-me conectado"
+                                checked
+                                required
+                            >
+                            <label for="conectado">Matenha-me conectado</label>
+                        </div>
+
+                        <button class="botao botao-primario" type="submit">
+                            Entrar
+                            <span class="material-symbols-outlined icone">
+                                login
+                            </span>
+                        </button>
+
+                    </form>
+
+                </section>
+
+                <p class="link">Ainda não possui conta? <a href="cadastro.html">Registre-se</a></p>
+
+            </main>
+        </div>        
+    </body>
+</html>
